@@ -1,0 +1,5 @@
+// Valid arithmetic expressions
+x = 10 + 5;
+y = x * 2;
+z = (x + y) / 3;
+result = x + y * z - 10;

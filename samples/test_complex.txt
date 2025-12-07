@@ -1,0 +1,8 @@
+// Complex expression test
+a = 5;
+b = 10;
+c = 15;
+temp1 = (a + b) * c;
+temp2 = temp1 - a;
+result = temp2 / (b + 2);
+final = result + 100 - 50;

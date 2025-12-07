@@ -1,0 +1,4 @@
+// Test file with syntax errors
+x = 10 +;
+y = * 5;
+z = (10 + 5;
